@@ -93,9 +93,9 @@ tomlkit==0.13.3 \
     # via
     #   -r requirements.in
     #   yq
-xmltodict==1.0.2 \
-    --hash=sha256:54306780b7c2175a3967cad1db92f218207e5bc1aba697d887807c0fb68b7649 \
-    --hash=sha256:62d0fddb0dcbc9f642745d8bbf4d81fd17d6dfaec5a15b5c1876300aad92af0d
+xmltodict==1.1.1 \
+    --hash=sha256:3a039b00d42d599c1d558cfde30e53b803f3cb4328631b56cd2b154f86998445 \
+    --hash=sha256:6bf5d7f787c3faa3d6925421162bc403bc8bc8294a915cbf710b23f3b7beed96
     # via
     #   -r requirements.in
     #   yq
